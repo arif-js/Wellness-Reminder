@@ -40,3 +40,11 @@ testem.log
 # System Files
 .DS_Store
 Thumbs.db
+
+# Local settings and secrets
+.env
+.env.*
+!.env.example
+
+# Private maintainer notes, never committed
+/STATUS.md
