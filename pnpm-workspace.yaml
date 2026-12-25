@@ -25,3 +25,8 @@ onlyBuiltDependencies:
 allowBuilds:
   electron: true
   esbuild: true
+
+# electron-builder still asks for tar 7, which has open security advisories.
+# pnpm 9 reads the copy of this in package.json. Remove both when electron-builder moves to tar 8.
+overrides:
+  tar: ^8.0.2
