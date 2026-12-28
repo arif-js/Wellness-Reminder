@@ -1,6 +1,7 @@
 <div align="center">
   <img src="artifacts/wellness-reminder/public/image.png" alt="Wellness Reminder Logo" width="200" />
   <h1>Wellness Reminder</h1>
+  <p><a href="https://github.com/arif-js/Wellness-Reminder"><img src="https://img.shields.io/github/stars/arif-js/Wellness-Reminder?style=social" alt="GitHub stars" /></a></p>
 </div>
 
 A gentle, privacy-first desktop application designed to remind you to hydrate, move, and stretch during your workday. Built with React, Vite, and Electron.
@@ -69,6 +70,12 @@ pnpm desktop:run
 ## Security & Privacy
 
 This application does not connect to any external APIs or cloud services. All configuration and daily progress data is stored locally in `~/Library/Application Support/Wellness Reminder/settings.json`.
+
+## Support
+
+If Wellness Reminder helped you, please consider giving it a star on GitHub.
+
+Found a bug or have a suggestion? Open an [issue](https://github.com/arif-js/Wellness-Reminder/issues).
 
 ---
 *a kinder workday.*
